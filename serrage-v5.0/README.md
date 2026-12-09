@@ -1,6 +1,6 @@
 # Calculateur 3D — Serrage boulonnerie & joints (v5.0)
 
-Outil terrain EDF business services — GROUPE DKE_SMI / 4- SMI IG.
+Outil terrain EDF BS.
 
 - Page en ligne : `https://pushseid.github.io/serrage/`
 - Fichier unique `index.html` : fonctionne aussi hors ligne (clé USB, Edge). Hors ligne, la vue 3D passe en projection simplifiée ; les calculs sont identiques.
